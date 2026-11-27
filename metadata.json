@@ -1,0 +1,6 @@
+{
+  "name": "ArusDana",
+  "description": "Aplikasi pelacak keuangan pribadi untuk mencatat pemasukan, pengeluaran, dan portofolio investasi yang tersinkron langsung dengan Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
